@@ -1,0 +1,68 @@
+@import "@fontsource-variable/inter";
+@import "tailwindcss";
+
+/*
+ * Tokens de design do VetCare. Valores extraídos dos protótipos do Figma (Cap. 3 da monografia):
+ * Latex/imagens/Diagramas/login.png e "tela inicial.png". Tema claro apenas.
+ * Antes de criar uma cor nova, verifique se uma destas já atende.
+ */
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+
+  /* Superfícies */
+  --color-background: #f4f7f4;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f3f7f6; /* fundo de campos e da busca */
+  --color-border: #dae8e6;
+  --color-divider: #deebe9;
+
+  /* Texto */
+  --color-foreground: #384a45;
+  --color-muted: #859994;
+  --color-placeholder: #b1bfbb;
+  --color-on-brand: #ffffff; /* texto sobre fundos de marca */
+
+  /* Marca (verde-água) */
+  --color-primary: #8bcbb7; /* painel do login, botão principal, "Novo Paciente" */
+  --color-primary-hover: #79bfa9;
+  --color-primary-light: #9ad2c0; /* círculos decorativos */
+  --color-primary-soft: #dff3ee; /* selo "Cuidando com amor" */
+  --color-primary-dark: #61a691; /* "Menu", "Novo Responsável" */
+  --color-primary-dark-hover: #548f7d;
+
+  /* Estados */
+  --color-danger: #b3443b;
+  --color-danger-soft: #fbeceb;
+  --color-warning: #8a5a00; /* "Aguardando" e "Alto" no protótipo de exames */
+  --color-warning-soft: #fdf0d5;
+
+  /* Blocos de módulo da tela inicial */
+  --color-modulo-agenda: #bddedb;
+  --color-modulo-pesquisa: #efe1bf;
+  --color-modulo-cadastros: #abd1e7;
+  --color-modulo-financeiro: #fdd4ab;
+  --color-modulo-venda: #efdeab;
+  --color-modulo-supervet: #bfe7dc;
+  --color-modulo-exames: #d1bfe7;
+  --color-modulo-mensagens: #efbfd1;
+  --color-modulo-sair: #f4d6d6;
+  --color-modulo-configurar: #e7e7ef;
+  --color-modulo-internacao: #bfe5d1;
+  --color-modulo-fila: #dceff3;
+
+  /* Ação secundária azul ("Solicitar exame" na pesquisa) */
+  --color-info-soft: #dfecf8;
+  --color-info: #3d6a96;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+}

@@ -1,0 +1,24 @@
+# Dependências e build
+node_modules/
+dist/
+dist-ssr/
+.vite/
+.tanstack/
+
+# Variáveis de ambiente (só o exemplo é versionado)
+*.local
+.env
+.env.*
+!.env.example
+
+# Testes E2E (Playwright) — saídas geradas a cada execução
+e2e/resultados/
+e2e/relatorio/
+
+# Editores / SO
+.idea/
+.vs/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store

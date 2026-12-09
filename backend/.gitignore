@@ -1,0 +1,20 @@
+# Build .NET
+bin/
+obj/
+TestResults/
+
+# Configuração local com segredos (use User Secrets; ver configurar-segredos.ps1)
+appsettings.Development.json
+
+# Arquivos de resultado de exame enviados em desenvolvimento (dados clínicos — LGPD)
+App_Data/
+
+# Editores / SO
+.vs/
+.idea/
+*.user
+*.suo
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
